@@ -14,17 +14,22 @@
 * SwitchXS, AssistiveWare
 
 ## Goggles
-### Refreshable Braille Keyboard (Brailliant)
-### Other
+Resources here.
+## Other
 * Headmounted stylus
 * Long capacitive stylus
 * Oven mitts
-#Media
+* Refreshable Braille Keyboard (Brailliant)
+
+# Media
+
 * SmartTV
 * Apple Airport Express
 * AppleTV
 *  Speakers, wired and bluetooth
-#Misc
+
+# Misc
+
 * Rechargeable batteries
 * Toolkit
 *  Cables
@@ -37,7 +42,6 @@
 * HeadMouse extreme and Keystrokes
 * Mobile devices with keyboards
 * Build out sample before/after web apps
-
 
 
 
