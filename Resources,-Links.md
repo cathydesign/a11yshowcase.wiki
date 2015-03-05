@@ -1,3 +1,3 @@
 # Resources, Links
-* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/. Contains resources for goggles and visual simulators on mobile, and in Chrome browser.
+* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/). Contains resources for goggles and visual simulators on mobile, and in Chrome browser.
 * [Sneak Peek Accessibility Showcase Blog](https://www.paypal-engineering.com/2014/03/13/get-a-sneak-peek-into-paypal-accessibility-showcase/)
