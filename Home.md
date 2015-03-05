@@ -2,14 +2,18 @@
 
 ## Equipment
 ### PC Desktop
+
 * NVDA
 * JAWS (licensed)
 * WebCam
 * Camera Mouse
+
 ### iMac
+
 * Single switches
 * SwitchXS, AssistiveWare
-### Goggles
+
+## Goggles
 ### Refreshable Braille Keyboard (Brailliant)
 ### Other
 * Headmounted stylus
