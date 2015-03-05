@@ -38,7 +38,8 @@ Resources here.
 *  Disinfectant wipes (for goggles)
 *  Ethernet connections for desktops with hub
 *  Oven mitts, rubber bands
-#Next Steps
+
+# In Progress
 * HeadMouse extreme and Keystrokes
 * Mobile devices with keyboards
 * Build out sample before/after web apps
