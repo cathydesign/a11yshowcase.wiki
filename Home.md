@@ -29,7 +29,10 @@
 ## Mobile software
 * Free: VisionSim, Braille Institute
 * Free: CVSimulator (color vision deficiencies) Chromatic Vision Simulator
+* iPad installed free EyeNote money reader, purchased LookTel Money reader
+
 ## Other
+* Money bill reader
 * Headmounted stylus
 * Long capacitive stylus
 * Oven mitts
