@@ -6,7 +6,7 @@
 * NVDA
 * JAWS (licensed)
 * WebCam
-* Camera Mouse
+* [CameraMouse](http://cameramouse.org) uses webcam
 
 ### iMac
 
@@ -16,12 +16,16 @@
 * Can use VO utility> Commanders> keyboard  to set key commands to turn on/off screen curtain 
 
 ## Goggles
-Resources here.
+
+* [Zimmerman Low Vision Simulation Kit](http://www.lowvisionsimulationkit.com)
+* [Fork in the Road - Low Vision Simulators](http://www.lowvisionsimulators.com/find-the-right-low-vision-simulator)
 ## Mobile
 * iPad2 
 * Nexus5 
 * Bring your own device
-
+## Mobile software
+* Free: VisionSim, Braille Institute
+* Free: CVSimulator (color vision deficiencies) Chromatic Vision Simulator
 ## Other
 * Headmounted stylus
 * Long capacitive stylus
@@ -30,14 +34,14 @@ Resources here.
 
 # Media
 
-* SmartTV
+* SmartTV (50-55 inch) depends on size of room
 * Apple Airport Express
 * AppleTV
 *  Speakers, wired and bluetooth
 
 # Misc
 
-* Rechargeable batteries
+* Rechargeable batteries AA, AAA, and charger
 * Toolkit
 *  Cables
 *  USB hubs, power supplies
