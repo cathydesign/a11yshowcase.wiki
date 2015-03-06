@@ -22,7 +22,9 @@
 
 * [Zimmerman Low Vision Simulation Kit](http://www.lowvisionsimulationkit.com)
 * [Fork in the Road - Low Vision Simulators](http://www.lowvisionsimulators.com/find-the-right-low-vision-simulator)
+
 ## Mobile
+
 * iPad2 
 * Nexus5 
 * Bring your own device
