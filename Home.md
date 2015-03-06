@@ -7,13 +7,16 @@
 * JAWS (licensed)
 * WebCam
 * [CameraMouse](http://cameramouse.org) uses webcam
+* Zoomtext and zoomtext keyboard
+* Windows OS: onscreen keyboard, magnifier
 
 ### iMac
 
 * Single switches - different sizes. Use USB versions or older ones with adapters such as Swifty
 * SwitchXS, AssistiveWare
 * Magic Trackpad (VO triple tap to turn on/off screen curtain) turn on Trackpad commander
-* Can use VO utility> Commanders> keyboard  to set key commands to turn on/off screen curtain 
+* Screen reader: use built in VoiceOver
+* Can use VO utility> Commanders> keyboard  to set key commands to turn on/off screen curtain  
 
 ## Goggles
 
