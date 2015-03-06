@@ -61,9 +61,18 @@
 *  Oven mitts, rubber bands
 
 # In Progress
+
 * HeadMouse extreme and Keystrokes, AssistiveWare
 * Mobile devices with keyboards
 * Build out sample before/after web apps
+
+# Feedback - survey
+
+* Overall, the accessibility showcase experience was (rate)
+* I will be able to apply what I learned to my work (rate)
+* What parts of the experience were most useful? 
+* How could the experience be improved?
+
 
 
 # Publications
