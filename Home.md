@@ -67,7 +67,7 @@
 * Build out sample before/after web apps
 
 # Feedback - survey
-
+Online survey sent after a showcase tour. 
 * Overall, the accessibility showcase experience was (rate)
 * I will be able to apply what I learned to my work (rate)
 * What parts of the experience were most useful? 
