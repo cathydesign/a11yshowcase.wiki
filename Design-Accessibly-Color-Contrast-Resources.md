@@ -1,3 +1,12 @@
-# Check Color codes
-# Simulators
-# Additional references mentioned in slides
+## Resources 
+Design Accessibly - Color Contrast tips and tools, ignite OSCON 2015
+## Check Color codes
+When creating your visual UI style guideline, check the color codes (in hexadecimal) for text on a background and make sure they pass the minimum WCAG2.0 AA guideline:
+
+[WebAIM Color Contrast Checker](http://webaim.org/resources/contrastchecker/)
+Desktop tools available on Macs and PCs that you can use to check codes in hexadecimal or RGB:
+[Color Contrast Analyser (CCA)](http://www.paciellogroup.com/resources/contrastanalyser/)
+
+Web-based tool that generates 
+## Simulators
+## Additional references mentioned in slides
