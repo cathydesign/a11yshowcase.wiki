@@ -27,3 +27,8 @@ Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 
 * WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). [WAVE, Firefox add on](http://wave.webaim.org/toolbar/)
 
 * [HTML Code Sniffer](http://squizlabs.github.io/HTML_CodeSniffer/)
+
+
+ 
+## Publications
+* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/). Contains links for goggles and visual simulators on mobile, and in Chrome browser.
