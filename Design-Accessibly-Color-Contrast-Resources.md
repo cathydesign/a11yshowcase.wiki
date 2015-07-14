@@ -14,11 +14,16 @@ When creating your visual UI style guideline, check the color codes (in hexadeci
 
 
 ## Simulators
+
+Show how differently sighted individuals may be viewing your web or mobile apps.
+
+*[No Coffee Vision Simulator](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl?hl=en-US). Can view web pages with simulations for low vision and color vision deficiencies.
+
+* Mobile App simulators
+
 ## Accessibility Evaluation Tools
 Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 2.0 for elements that can be detected directly in the code, including color contrast ratio.
 
-* WebAIM  Accessibility evaluation tool: 
-** [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). 
-** [WAVE, Firefox add on](http://wave.webaim.org/toolbar/)
+* WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). [WAVE, Firefox add on](http://wave.webaim.org/toolbar/)
 
 * [HTML Code Sniffer](http://squizlabs.github.io/HTML_CodeSniffer/)
