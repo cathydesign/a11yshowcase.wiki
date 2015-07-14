@@ -10,6 +10,8 @@ When creating your visual UI style guideline, check the color codes (in hexadeci
 
 * Analyze combinations from a color palette - shows which combinations meet WCAG 2.0 guidelines. [Color Palette Accessibility Evaluator](http://accessibility.oit.ncsu.edu/tools/color-contrast/)
 
-Web-based tool that generates 
+* Check live pages, analyzes the css and shows what passes and what does not. [Juicy Studio Accessibility Toolbar, Firefox browser Add-On](https://addons.mozilla.org/en-us/firefox/addon/juicy-studio-accessibility-too/). From the page you want to analyze, select Colour Contrast analyser > Luminosity Contrast Ratio.
+
+
 ## Simulators
 ## Additional references mentioned in slides
