@@ -19,13 +19,23 @@ Show how differently sighted individuals may be viewing your web or mobile apps.
 
 *[No Coffee Vision Simulator](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl?hl=en-US). Can view web pages with simulations for low vision and color vision deficiencies.
 
-### Mobile App simulators
+### Mobile App simulators (free)
 
-* VisionSim by the Braille Institute for [VisionSim iOS](https://itunes.apple.com/us/app/visionsim-by-braille-institute/id525114829?mt=8) Apple iOS devices, and 
+Color Vision Simulator (CVSimulator) by Kazunori Asada for 
 
-* [VisionSim Android](https://play.google.com/store/apps/details?id=com.BrailleIns.VisionSim&hl=en" )Android devices.
+* [CVSimulator, iOS](https://itunes.apple.com/us/app/chromatic-vision-simulator/id389310222?mt=8)
+
+* [CVSimulator, Android](https://play.google.com/store/apps/details?id=asada0.android.cvsimulator&hl=en)
+
+
+Low Vision simulators, Braille Institute:
+
+* [iOS: VisionSim](https://itunes.apple.com/us/app/visionsim-by-braille-institute/id525114829?mt=8) 
+
+* [Android: VisionSim](https://play.google.com/store/apps/details?id=com.BrailleIns.VisionSim&hl=en" )
 
 ## Accessibility Evaluation Tools
+
 Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 2.0 for elements that can be detected directly in the code, including color contrast ratio.
 
 * WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). [WAVE, Firefox add on](http://wave.webaim.org/toolbar/)
