@@ -19,7 +19,11 @@ Show how differently sighted individuals may be viewing your web or mobile apps.
 
 *[No Coffee Vision Simulator](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl?hl=en-US). Can view web pages with simulations for low vision and color vision deficiencies.
 
-* Mobile App simulators
+### Mobile App simulators
+
+* VisionSim by the Braille Institute for [VisionSim iOS](https://itunes.apple.com/us/app/visionsim-by-braille-institute/id525114829?mt=8) Apple iOS devices, and 
+
+* [VisionSim Android](https://play.google.com/store/apps/details?id=com.BrailleIns.VisionSim&hl=en" )Android devices.
 
 ## Accessibility Evaluation Tools
 Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 2.0 for elements that can be detected directly in the code, including color contrast ratio.
