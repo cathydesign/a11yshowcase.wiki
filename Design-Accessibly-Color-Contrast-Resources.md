@@ -1,5 +1,5 @@
 ## Resources 
-Design Accessibly - Color Contrast tips and tools, ignite OSCON 2015
+Design Accessibly - Color Contrast tips and tools, ignite OSCON 2015, Fluent March 2016
 ## Check Color codes
 When creating your visual UI style guideline, check the color codes (in hexadecimal) for text on a background and make sure they pass the minimum WCAG2.0 AA guideline:
 
