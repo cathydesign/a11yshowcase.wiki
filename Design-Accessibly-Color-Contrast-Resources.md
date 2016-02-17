@@ -17,7 +17,7 @@ When creating your visual UI style guideline, check the color codes (in hexadeci
 
 Show how differently sighted individuals may be viewing your web or mobile apps.
 
-*[No Coffee Vision Simulator](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl?hl=en-US). Can view web pages with simulations for low vision and color vision deficiencies.
+* [No Coffee Vision Simulator](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl?hl=en-US). Can view web pages with simulations for low vision and color vision deficiencies.
 
 ### Mobile App simulators (free)
 
@@ -38,11 +38,11 @@ Low Vision simulators, Braille Institute:
 
 Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 2.0 for elements that can be detected directly in the code, including color contrast ratio.
 
-* WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). [WAVE, Firefox add on](http://wave.webaim.org/toolbar/)
+* WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). 
 
 * [HTML Code Sniffer](http://squizlabs.github.io/HTML_CodeSniffer/)
 
-
+* Other resources from list on W3C: [Web Accessibility evaluation Tools List](https://www.w3.org/WAI/ER/tools/) 
  
 ## Publications
 * [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/). Contains links for goggles and visual simulators on mobile, and in Chrome browser.
