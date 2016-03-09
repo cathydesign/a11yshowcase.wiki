@@ -5,6 +5,7 @@ Design Accessibly - Color Contrast tips and tools, Fluent March 2016
 
 * Check live pages, analyzes the css and shows what passes and what does not. [Juicy Studio Accessibility Toolbar, Firefox browser Add-On](https://addons.mozilla.org/en-us/firefox/addon/juicy-studio-accessibility-too/). From the page you want to analyze, select Colour Contrast analyser > Luminosity Contrast Ratio.
 
+* WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). View the contrast tab. Shows only contrast issues. Includes color contrast checker you can use to find a combination of colors that does pass.
 
 ## Check Color codes
 When creating your visual UI style guideline, check the color codes (in hexadecimal) for text on a background and make sure they pass the minimum WCAG2.0 AA guideline:
