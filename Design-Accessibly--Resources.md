@@ -3,7 +3,7 @@
  
 * Added resources for design accessibly discussions in April 2016.
 
-* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/) by Cathy O'Connor.
+* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/) by Cathy O'Connor. References include links to vision simulator goggles.
 
 * Added resources for design accessibly discussions in April 2016.
 
