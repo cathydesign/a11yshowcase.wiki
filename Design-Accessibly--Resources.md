@@ -1,5 +1,11 @@
-## Resources 
-Design Accessibly - Color Contrast tips and tools, Fluent March 2016. April 2016; added more resources for design accessibly discussions.
+## Resources  
+* Design Accessibly - Color Contrast tips and tools, Fluent March 2016.
+ 
+* Added resources for design accessibly discussions in April 2016.
+
+* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/) by Cathy O'Connor.
+
+* Added resources for design accessibly discussions in April 2016.
 
 ## Check Web Pages
 
@@ -16,8 +22,6 @@ When creating your visual UI style guideline, check the color codes (in hexadeci
 [Color Contrast Analyser (CCA)](http://www.paciellogroup.com/resources/contrastanalyser/)
 
 * Analyze combinations from a color palette - shows which combinations meet WCAG 2.0 guidelines. [Color Palette Accessibility Evaluator](http://accessibility.oit.ncsu.edu/tools/color-contrast/)
-
-
 
 ## Simulators
 
@@ -50,10 +54,7 @@ Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 
 
 * Other resources from list on W3C: [Web Accessibility evaluation Tools List](https://www.w3.org/WAI/ER/tools/) 
 
-* Web Content accessibility 
- 
-## Publications
-* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/) Cathy O'Connor.
+
 
 ## Guidelines
 * W3C Web Content Accessibility Guidelines WCAG 2.0
