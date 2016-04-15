@@ -1,5 +1,5 @@
 ## Resources 
-Design Accessibly - Color Contrast tips and tools, Fluent March 2016
+Design Accessibly - Color Contrast tips and tools, Fluent March 2016. April 2016; added more resources for design accessibly discussions.
 
 ## Check Web Pages
 
@@ -58,5 +58,4 @@ Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 
 * [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
 * [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700)
 * [Look no hands] (http://www.looknohands.me/) Designer
-
 
