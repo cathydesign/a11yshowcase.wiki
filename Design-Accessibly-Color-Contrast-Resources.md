@@ -49,13 +49,19 @@ Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 
 * [HTML Code Sniffer](http://squizlabs.github.io/HTML_CodeSniffer/)
 
 * Other resources from list on W3C: [Web Accessibility evaluation Tools List](https://www.w3.org/WAI/ER/tools/) 
+
+* Web Content accessibility 
  
 ## Publications
-* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/). Contains links for goggles and visual simulators on mobile, and in Chrome browser.
+* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/) Cathy O'Connor.
 
-## Other resources
+## Guidelines
+* W3C Web Content Accessibility Guidelines WCAG 2.0
+
+* Subset of WCAG 2.0 applies to mobile apps
+
+## Other resources - Videos 
 
 * [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
-* [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700)
+* [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700) 
 * [Look no hands] (http://www.looknohands.me/) Michelle Vandy, Designer 
-
