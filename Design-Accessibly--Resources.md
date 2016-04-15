@@ -24,6 +24,11 @@ Show how differently sighted individuals may be viewing your web or mobile apps.
 
 * [No Coffee Vision Simulator](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl?hl=en-US). Can view web pages with simulations for low vision and color vision deficiencies.
 
+
+* Goggles [Zimmerman Low Vision Simulation Kit] (http://lowvisionsimulationkit.com)
+
+* [Answer Buzzers] (http://www.amazon.com/Learning-Resources-LER3774-Answer-Buzzers/dp/B004DJ51HQ?ie=UTF8&keywords=answer%20buzzers&qid=1460737016&ref_=sr_1_1&sr=8-1), Learning Resources brightly colored buttons that have different sounds. (Button Colors: blue orange, green magenta) use in demos for color vision deficiencies.
+
 ### Mobile App simulators (free)
 
 Color Vision Simulator (CVSimulator) by Kazunori Asada for 
@@ -39,9 +44,7 @@ Low Vision simulators, Braille Institute:
 
 * [Android: VisionSim](https://play.google.com/store/apps/details?id=com.BrailleIns.VisionSim&hl=en" )
 
-Goggles
 
-*  [Zimmerman Low Vision Simulation Kit] (http://lowvisionsimulationkit.com)
 
 
 ## Accessibility Evaluation Tools
