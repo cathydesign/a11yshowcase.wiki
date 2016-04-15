@@ -52,3 +52,11 @@ Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 
  
 ## Publications
 * [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/). Contains links for goggles and visual simulators on mobile, and in Chrome browser.
+
+## Other resources
+
+* [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
+* [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700)
+* [Look no hands] (http://www.looknohands.me/) Designer
+
+
