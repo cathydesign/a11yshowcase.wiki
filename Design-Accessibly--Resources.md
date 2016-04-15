@@ -1,11 +1,6 @@
-## Resources  
-* Design Accessibly - Color Contrast tips and tools, Fluent March 2016.
- 
-* Added resources for design accessibly discussions in April 2016.
+List of resources and references used in my design accessibly talks.
 
-* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/) by Cathy O'Connor. References include links to vision simulator goggles.
 
-* Added resources for design accessibly discussions in April 2016.
 
 ## Check Web Pages
 
@@ -44,6 +39,11 @@ Low Vision simulators, Braille Institute:
 
 * [Android: VisionSim](https://play.google.com/store/apps/details?id=com.BrailleIns.VisionSim&hl=en" )
 
+Goggles
+
+*  [Zimmerman Low Vision Simulation Kit] (http://lowvisionsimulationkit.com)
+
+
 ## Accessibility Evaluation Tools
 
 Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 2.0 for elements that can be detected directly in the code, including color contrast ratio.
@@ -57,12 +57,18 @@ Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 
 
 
 ## Guidelines
-* W3C Web Content Accessibility Guidelines WCAG 2.0
+* [W3C Web Content Accessibility Guidelines WCAG 2.0] (http://www.w3.org/TR/WCAG20/)
 
-* Subset of WCAG 2.0 applies to mobile apps
+* Subset of WCAG 2.0 applies to mobile apps. [Mobile Techniques] (http://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/)
+
+* Mobile app Developers: use the accessibility APIs and documentation for Android, and iOS.
 
 ## Other resources - Videos 
 
 * [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
 * [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700) 
 * [Look no hands] (http://www.looknohands.me/) Michelle Vandy, Designer 
+
+## Publications
+
+* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/) by Cathy O'Connor. 
