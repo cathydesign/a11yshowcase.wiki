@@ -27,13 +27,13 @@ Show how differently sighted individuals may be viewing your web or mobile apps.
 
 * Goggles [Zimmerman Low Vision Simulation Kit] (http://lowvisionsimulationkit.com)
 
-* Color vision deficiency simulators:  
+Color vision deficiency simulators:  
 
-** Color therapy glasses which come in many colors try:  red, or purple lens.  
+* Color therapy glasses which come in many colors try:  red, or purple lens.  
 
-** Red-blue(cyan) anaglyph 3D paper glasses.  Close one eye.
+* Red-blue(cyan) anaglyph 3D paper glasses.  Close one eye.
 
-* [Answer Buzzers] (http://www.amazon.com/Learning-Resources-LER3774-Answer-Buzzers/dp/B004DJ51HQ?ie=UTF8&keywords=answer%20buzzers&qid=1460737016&ref_=sr_1_1&sr=8-1), Learning Resources. Brightly colored buttons that have different sounds.  (Button Colors: blue orange, green magenta) use in demos for color vision deficiencies.
+* [Answer Buzzers] (http://www.amazon.com/Learning-Resources-LER3774-Answer-Buzzers/dp/B004DJ51HQ?ie=UTF8&keywords=answer%20buzzers&qid=1460737016&ref_=sr_1_1&sr=8-1), Learning Resources. Brightly colored buttons that have different sounds.  (Button Colors: blue orange, green magenta) can be used in demos for color vision deficiencies with goggles or app simulators.
 
 ### Mobile App simulators (free)
 
