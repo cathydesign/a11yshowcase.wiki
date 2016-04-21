@@ -27,18 +27,24 @@ Show how differently sighted individuals may be viewing your web or mobile apps.
 
 * Goggles [Zimmerman Low Vision Simulation Kit] (http://lowvisionsimulationkit.com)
 
-* [Answer Buzzers] (http://www.amazon.com/Learning-Resources-LER3774-Answer-Buzzers/dp/B004DJ51HQ?ie=UTF8&keywords=answer%20buzzers&qid=1460737016&ref_=sr_1_1&sr=8-1), Learning Resources brightly colored buttons that have different sounds. (Button Colors: blue orange, green magenta) use in demos for color vision deficiencies.
+* Color vision deficiency simulators:  
+
+** Color therapy glasses which come in many colors try:  red, or purple lens.  
+
+** Red-blue(cyan) anaglyph 3D paper glasses.  Close one eye.
+
+* [Answer Buzzers] (http://www.amazon.com/Learning-Resources-LER3774-Answer-Buzzers/dp/B004DJ51HQ?ie=UTF8&keywords=answer%20buzzers&qid=1460737016&ref_=sr_1_1&sr=8-1), Learning Resources. Brightly colored buttons that have different sounds.  (Button Colors: blue orange, green magenta) use in demos for color vision deficiencies.
 
 ### Mobile App simulators (free)
 
-Color Vision Simulator (CVSimulator) by Kazunori Asada for 
+Color Vision Simulator (CVSimulator) by Kazunori Asada shows deuteranopia, protanopia, and tritanopia.
 
 * [CVSimulator, iOS](https://itunes.apple.com/us/app/chromatic-vision-simulator/id389310222?mt=8)
 
 * [CVSimulator, Android](https://play.google.com/store/apps/details?id=asada0.android.cvsimulator&hl=en)
 
 
-Low Vision simulators, Braille Institute:
+Low Vision simulators, Braille Institute. Simulates inherited and age-related conditions.  
 
 * [iOS: VisionSim](https://itunes.apple.com/us/app/visionsim-by-braille-institute/id525114829?mt=8) 
 
