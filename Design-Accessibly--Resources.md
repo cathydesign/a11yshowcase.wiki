@@ -19,7 +19,7 @@ When creating your visual UI style guideline, check the color codes (in hexadeci
 
 * Analyze combinations from a color palette - shows which combinations meet WCAG 2.0 guidelines. [Color Palette Accessibility Evaluator](http://accessibility.oit.ncsu.edu/tools/color-contrast/)
 
-* Text over photograph backgrounds -  [Chrome plugin: Color Contrast Analyser](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll?hl=en). 
+*  [Chrome plugin: Color Contrast Analyser](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll?hl=en) Test color contrast for text when using photographic backgrounds. 
 
 ## Simulators
 
