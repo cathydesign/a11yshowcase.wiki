@@ -18,6 +18,8 @@ When creating your visual UI style guideline, check the color codes (in hexadeci
 
 * Analyze combinations from a color palette - shows which combinations meet WCAG 2.0 guidelines. [Color Palette Accessibility Evaluator](http://accessibility.oit.ncsu.edu/tools/color-contrast/)
 
+* Text over photographs: Chrome plugin color contrast analyzer.
+
 ## Simulators
 
 Show how differently sighted individuals may be viewing your web or mobile apps.
