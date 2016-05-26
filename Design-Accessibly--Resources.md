@@ -16,9 +16,10 @@ When creating your visual UI style guideline, check the color codes (in hexadeci
 * Desktop tools available on Macs and PCs that you can use to check codes in hexadecimal or RGB:
 [Color Contrast Analyser (CCA)](http://www.paciellogroup.com/resources/contrastanalyser/)
 
+
 * Analyze combinations from a color palette - shows which combinations meet WCAG 2.0 guidelines. [Color Palette Accessibility Evaluator](http://accessibility.oit.ncsu.edu/tools/color-contrast/)
 
-* Text over photograph backgrounds: [Chrome plugin: Color Contrast Analyser](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll?hl=en). 
+* Text over photograph backgrounds -  [Chrome plugin: Color Contrast Analyser](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll?hl=en). 
 
 ## Simulators
 
