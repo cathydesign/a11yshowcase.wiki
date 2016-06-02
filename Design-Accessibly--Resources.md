@@ -80,6 +80,8 @@ Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 
 * [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
 * [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700) 
 * [Look no hands] (http://www.looknohands.me/) Michelle Vandy, Designer 
+* [Laura Palmero, Google, Keynote, Fluent 2016](http://conferences.oreilly.com/fluent/javascript-html-us/public/schedule/speakers)
+
 
 ## Publications
 
