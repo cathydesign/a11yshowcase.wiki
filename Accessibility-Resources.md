@@ -1,5 +1,12 @@
-# Build your own Accessibility Showcase Experience resources
+# Accessibility Resources
+* [Introduction to Web Accessibility and W3C Standards] (https://www.w3.org/WAI/videos/standards-and-benefits.html) new short video December 2017
+* [Web Accessibility Initiative] (https://www.w3.org/WAI/gettingstarted/)from the W3C
+* [Web Accessibility In Mind WebAIM](http://www.webaim.org)   
+* [lynda.com Foundations of UX: accessibility] (https://www.lynda.com/Accessibility-tutorials/Foundations-UX-Accessibility/435008-2.html)need a subscription
 
+
+# Build your own Accessibility Showcase Experience resources
+From a talk I gave at CSUN a few years ago.
 ## Equipment
 ### PC Desktop
 
@@ -77,4 +84,3 @@ Online survey sent after a showcase tour.
 
 # Publications
 * [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/). Contains links for goggles and visual simulators on mobile, and in Chrome browser.
-* [Sneak Peek Accessibility Showcase Blog](https://www.paypal-engineering.com/2014/03/13/get-a-sneak-peek-into-paypal-accessibility-showcase/)
