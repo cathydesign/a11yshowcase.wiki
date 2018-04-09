@@ -83,4 +83,4 @@ Online survey sent after a showcase tour.
 
 
 # Publications
-* [Design Accessibly, See Differently, Color Contrast Tips and Tools](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/). Contains links for goggles and visual simulators on mobile, and in Chrome browser.
+* [Everything About Color contrast and Why You Should Rethink it](http://www.smashingmagazine.com/2014/10/22/color-contrast-tips-and-tools-for-accessibility/). Contains links for goggles and visual simulators on mobile, and in Chrome browser.
