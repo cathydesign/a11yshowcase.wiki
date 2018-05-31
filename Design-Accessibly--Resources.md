@@ -21,7 +21,7 @@ Show how differently sighted individuals may be viewing your web or mobile apps.
 * [No Coffee Vision Simulator](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl?hl=en-US). Can view web pages with simulations for low vision and color vision deficiencies.
 
 
-* Goggles [Zimmerman Low Vision Simulation Kit] (http://lowvisionsimulationkit.com)
+* Goggles [Zimmerman Low Vision Simulation Kit](http://lowvisionsimulationkit.com)
 
 Color vision deficiency simulators:  
 
@@ -33,7 +33,7 @@ Color vision deficiency simulators:
 
 ### Mobile App simulators (free)
 
-Color Vision Simulator (CVSimulator) by Kazunori Asada shows deuteranopia, protanopia, and tritanopia.
+Color Vision Simulator (CVSimulator) by Kazunori Asada shows deuteranopia, protanopia, and tritanopia:
 
 * [CVSimulator, iOS](https://itunes.apple.com/us/app/chromatic-vision-simulator/id389310222?mt=8)
 
@@ -60,13 +60,13 @@ Low Vision simulators, Braille Institute. Simulates inherited and age-related co
 
 ## Other resources - Videos 
 
-* Video: [Introduction to Web Accessibility 5 min] (https://www.w3.org/WAI/videos/standards-and-benefits.html) 
+* Video: [Introduction to Web Accessibility 5 min](https://www.w3.org/WAI/videos/standards-and-benefits.html) 
 
- [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
+ [Head designed LaesieWorks -Giesbert Nijhuis](https://www.youtube.com/watch?v=a7aRsBYAsO4)
 
 * [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700) 
 
-* [Look no hands] (http://www.looknohands.me/) Michelle Vandy, Designer 
+* [Look no hands](http://www.looknohands.me/) Michelle Vandy, Designer 
 
 ## Publications
 
