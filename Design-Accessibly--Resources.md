@@ -3,10 +3,13 @@ List of resources and references used in my design accessibly talks.
 
 
 ## Check Web Pages
+For accessibility issues that can be detected in the code there are chrome plugins:
+* Lighthouse plugin for Chrome, dev tools by Google [https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk?hl=en] includes accessibility tests.
 
-* Check live pages, analyzes the css and shows what passes and what does not. [Juicy Studio Accessibility Toolbar, Firefox browser Add-On](https://addons.mozilla.org/en-us/firefox/addon/juicy-studio-accessibility-too/). From the page you want to analyze, select Colour Contrast analyser > Luminosity Contrast Ratio.
+* WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). View the contrast tab. Shows only contrast issues. Includes color contrast checker you can use to find a combination of colors that does pass. 
+* Google dev tools Lighthouse plugin
 
-* WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). View the contrast tab. Shows only contrast issues. Includes color contrast checker you can use to find a combination of colors that does pass.
+
 
 ## Check Color codes
 When creating your visual UI style guideline, check the color codes (in hexadecimal) for text on a background and make sure they pass the minimum WCAG2.0 AA guideline:
@@ -66,7 +69,7 @@ Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 
 
 * Other resources from list on W3C: [Web Accessibility evaluation Tools List](https://www.w3.org/WAI/ER/tools/) 
 
-
+* (not sure if available in latest version of firefox) Check live pages, analyzes the css and shows what passes and what does not for min color contrast. [Juicy Studio Accessibility Toolbar, Firefox browser Add-On](https://addons.mozilla.org/en-us/firefox/addon/juicy-studio-accessibility-too/). From the page you want to analyze, select Colour Contrast analyser > Luminosity Contrast Ratio.
 
 ## Guidelines
 * [W3C Web Content Accessibility Guidelines WCAG 2.0] (http://www.w3.org/TR/WCAG20/)
