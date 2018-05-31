@@ -3,25 +3,17 @@ List of resources and references used in my design accessibly talks.
 
 
 ## Check Web Pages
-For accessibility issues that can be detected in the code there are chrome plugins:
-* Google dev tool: [Lighthouse plugin for Chrome, dev tools by Google (https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk?hl=en] includes accessibility tests.)]
-
+For accessibility issues that can be detected in the code:
+* Google dev tool: [Lighthouse plugin for Chrome](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk?hl=en] includes accessibility tests.)
 * WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). View the contrast tab. Shows only contrast issues. Includes color contrast checker you can use to find a combination of colors that does pass. 
-* Google dev tools Lighthouse plugin
-
-
 
 ## Check Color codes
 When creating your visual UI style guideline, check the color codes (in hexadecimal) for text on a background and make sure they pass the minimum WCAG2.0 AA guideline:
 
 * [WebAIM Color Contrast Checker](http://webaim.org/resources/contrastchecker/)
-
 * Desktop tools available on Macs and PCs that you can use to check codes in hexadecimal or RGB:
 [Color Contrast Analyser (CCA)](http://www.paciellogroup.com/resources/contrastanalyser/)
-
-
 * Analyze combinations from a color palette - shows which combinations meet WCAG 2.0 guidelines. [Color Palette Accessibility Evaluator](http://accessibility.oit.ncsu.edu/tools/color-contrast/)
-
 *  [Chrome plugin: Color Contrast Analyser](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll?hl=en) Test color contrast for text when using photographic backgrounds. 
 
 ## Simulators
