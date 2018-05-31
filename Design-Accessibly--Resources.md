@@ -47,8 +47,10 @@ Low Vision simulators, Braille Institute. Simulates inherited and age-related co
 * [iOS: VisionSim](https://itunes.apple.com/us/app/visionsim-by-braille-institute/id525114829?mt=8) 
 
 * [Android: VisionSim](https://play.google.com/store/apps/details?id=com.BrailleIns.VisionSim&hl=en" )
-
-
+** Guideliness
+* [Introduction to Web Accessibility and W3C Standards] (https://www.w3.org/WAI/videos/standards-and-benefits.html) new short video December 2017
+* [Web Accessibility Initiative] (https://www.w3.org/WAI/gettingstarted/)from the W3C
+* [Web Accessibility In Mind WebAIM](http://www.webaim.org)   
 
 
 ## Accessibility Evaluation Tools
