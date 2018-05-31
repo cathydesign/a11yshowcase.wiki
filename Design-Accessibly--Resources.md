@@ -60,7 +60,7 @@ Low Vision simulators, Braille Institute. Simulates inherited and age-related co
 
 ## Other resources - Videos 
 
-* Video: [Introduction to Web Accessibility and W3C Standards in 5 minutes] (https://www.w3.org/WAI/videos/standards-and-benefits.html) 
+* Video: [Introduction to Web Accessibility5 min] (https://www.w3.org/WAI/videos/standards-and-benefits.html) 
  [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
 * [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700) 
 * [Look no hands] (http://www.looknohands.me/) Michelle Vandy, Designer 
