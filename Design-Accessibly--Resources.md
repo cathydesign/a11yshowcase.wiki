@@ -1,9 +1,7 @@
 List of resources and references used in my design accessibly talks.
 
-
-
 ## Check Web Pages
-For accessibility issues that can be detected in the code:
+For accessibility issues that can be detected in the code, including color contrast:
 * Google dev tool: [Lighthouse plugin for Chrome](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk?hl=en) includes accessibility tests.
 * WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). View the contrast tab. Shows only contrast issues. Includes color contrast checker you can use to find a combination of colors that does pass. 
 
@@ -53,24 +51,12 @@ Low Vision simulators, Braille Institute. Simulates inherited and age-related co
 * [Web Accessibility In Mind WebAIM](http://www.webaim.org)   
 
 
-## Accessibility Evaluation Tools
-
-Tools that check for conformance to Web Content Accessibility Guidelines (WCAG) 2.0 for elements that can be detected directly in the code, including color contrast ratio.
-
-* WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). 
-
-* [HTML Code Sniffer](http://squizlabs.github.io/HTML_CodeSniffer/)
-
-* Other resources from list on W3C: [Web Accessibility evaluation Tools List](https://www.w3.org/WAI/ER/tools/) 
-
-* (not sure if available in latest version of firefox) Check live pages, analyzes the css and shows what passes and what does not for min color contrast. [Juicy Studio Accessibility Toolbar, Firefox browser Add-On](https://addons.mozilla.org/en-us/firefox/addon/juicy-studio-accessibility-too/). From the page you want to analyze, select Colour Contrast analyser > Luminosity Contrast Ratio.
-
-## Guidelines
+## Accessibility Guidelines
 * [W3C Web Content Accessibility Guidelines WCAG 2.0] (http://www.w3.org/TR/WCAG20/)
 
 * Subset of WCAG 2.0 applies to mobile apps. [Mobile Techniques] (http://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/)
 
-* Mobile app Developers: use the accessibility APIs and documentation for Android, and iOS.
+* Mobile app Developers: use the Developer's accessibility APIs and documentation for Android, and iOS.
 
 ## Other resources - Videos 
 
