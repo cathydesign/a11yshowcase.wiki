@@ -29,7 +29,7 @@ Color vision deficiency simulators:
 
 * Red-blue(cyan) anaglyph 3D paper glasses.  Close one eye.
 
-* [Answer Buzzers] (http://www.amazon.com/Learning-Resources-LER3774-Answer-Buzzers/dp/B004DJ51HQ?ie=UTF8&keywords=answer%20buzzers&qid=1460737016&ref_=sr_1_1&sr=8-1), Learning Resources. Brightly colored buttons that have different sounds.  (Button Colors: blue orange, green magenta) can be used in demos for color vision deficiencies with goggles or app simulators.
+* [Answer Buzzers](http://www.amazon.com/Learning-Resources-LER3774-Answer-Buzzers/dp/B004DJ51HQ?ie=UTF8&keywords=answer%20buzzers&qid=1460737016&ref_=sr_1_1&sr=8-1), Learning Resources. Brightly colored buttons that have different sounds.  (Button Colors: blue orange, green magenta) can be used in demos for color vision deficiencies with goggles or app simulators.
 
 ### Mobile App simulators (free)
 
@@ -46,23 +46,26 @@ Low Vision simulators, Braille Institute. Simulates inherited and age-related co
 
 * [Android: VisionSim](https://play.google.com/store/apps/details?id=com.BrailleIns.VisionSim&hl=en" )
 
-** Accessibility Guidelines
+## Accessibility Guidelines
 
-* [Introduction to Web Accessibility and W3C Standards](https://www.w3.org/WAI/videos/standards-and-benefits.html) new short video December 2017
+* [Introduction to Web Accessibility and W3C Standards](https://www.w3.org/WAI/videos/standards-and-benefits.html) 
 
-* [Web Accessibility Initiative WAI Get Started] (https://www.w3.org/WAI/gettingstarted/)from the W3C
+* [Web Accessibility Initiative WAI Get Started](https://www.w3.org/WAI/gettingstarted/)from the W3C
 
-* [W3C Web Content Accessibility Guidelines WCAG 2.0] (http://www.w3.org/TR/WCAG20/)
+* [W3C Web Content Accessibility Guidelines WCAG 2.0](http://www.w3.org/TR/WCAG20/)
 
-* Subset of WCAG 2.0 applies to mobile apps. [Mobile Techniques] (http://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/) 
+* Subset of WCAG 2.0 applies to mobile apps. [Mobile Techniques](http://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/) 
 
 * Mobile app Developers: use the Developer's accessibility APIs and documentation for Android, and iOS.
 
 ## Other resources - Videos 
 
-* Video: [Introduction to Web Accessibility5 min] (https://www.w3.org/WAI/videos/standards-and-benefits.html) 
+* Video: [Introduction to Web Accessibility 5 min] (https://www.w3.org/WAI/videos/standards-and-benefits.html) 
+
  [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
+
 * [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700) 
+
 * [Look no hands] (http://www.looknohands.me/) Michelle Vandy, Designer 
 
 ## Publications
