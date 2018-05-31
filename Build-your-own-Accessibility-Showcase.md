@@ -1,11 +1,6 @@
-# Accessibility Resources
-* [Introduction to Web Accessibility and W3C Standards] (https://www.w3.org/WAI/videos/standards-and-benefits.html) new short video December 2017
-* [Web Accessibility Initiative] (https://www.w3.org/WAI/gettingstarted/)from the W3C
-* [Web Accessibility In Mind WebAIM](http://www.webaim.org)   
-* [lynda.com Foundations of UX: accessibility] (https://www.lynda.com/Accessibility-tutorials/Foundations-UX-Accessibility/435008-2.html)need a subscription
 
+# Build your own Accessibility Showcase Experience- Resources 
 
-# Build your own Accessibility Showcase Experience resources
 From a talk I gave at CSUN a few years ago.
 ## Equipment
 ### PC Desktop
@@ -33,12 +28,12 @@ From a talk I gave at CSUN a few years ago.
 ## Mobile
 
 * iPad2 
-* Nexus5 
+* Google android device ie Nexus or later 
 * Bring your own device
 
 ## Mobile software
 
-* Free: VisionSim, Braille Institute
+* Free: VisionSim, Braille Institute (doesnt work with latest iOS versions (may 2018)
 * Free: CVSimulator (color vision deficiencies) Chromatic Vision Simulator
 * iPad installed free EyeNote money reader, purchased LookTel Money reader
 
