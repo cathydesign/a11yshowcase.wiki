@@ -45,22 +45,23 @@ Low Vision simulators, Braille Institute. Simulates inherited and age-related co
 * [iOS: VisionSim](https://itunes.apple.com/us/app/visionsim-by-braille-institute/id525114829?mt=8) 
 
 * [Android: VisionSim](https://play.google.com/store/apps/details?id=com.BrailleIns.VisionSim&hl=en" )
-** Guideliness
-* [Introduction to Web Accessibility and W3C Standards] (https://www.w3.org/WAI/videos/standards-and-benefits.html) new short video December 2017
-* [Web Accessibility Initiative] (https://www.w3.org/WAI/gettingstarted/)from the W3C
-* [Web Accessibility In Mind WebAIM](http://www.webaim.org)   
 
+** Accessibility Guidelines
 
-## Accessibility Guidelines
+* [Introduction to Web Accessibility and W3C Standards](https://www.w3.org/WAI/videos/standards-and-benefits.html) new short video December 2017
+
+* [Web Accessibility Initiative WAI Get Started] (https://www.w3.org/WAI/gettingstarted/)from the W3C
+
 * [W3C Web Content Accessibility Guidelines WCAG 2.0] (http://www.w3.org/TR/WCAG20/)
 
-* Subset of WCAG 2.0 applies to mobile apps. [Mobile Techniques] (http://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/)
+* Subset of WCAG 2.0 applies to mobile apps. [Mobile Techniques] (http://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/) 
 
 * Mobile app Developers: use the Developer's accessibility APIs and documentation for Android, and iOS.
 
 ## Other resources - Videos 
 
-* [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
+* [Video: Introduction to Web Accessibility and W3C Standards in 5 minutes] (https://www.w3.org/WAI/videos/standards-and-benefits.html) 
+ [Head designed LaesieWorks -Giesbert Nijhuis] (https://www.youtube.com/watch?v=a7aRsBYAsO4)
 * [The Pointerless Web Nicholas Zakas](https://www.youtube.com/watch?v=ZoLOyyS5700) 
 * [Look no hands] (http://www.looknohands.me/) Michelle Vandy, Designer 
 
