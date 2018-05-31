@@ -4,7 +4,7 @@ List of resources and references used in my design accessibly talks.
 
 ## Check Web Pages
 For accessibility issues that can be detected in the code there are chrome plugins:
-* Lighthouse plugin for Chrome, dev tools by Google [https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk?hl=en] includes accessibility tests.
+* [Lighthouse plugin for Chrome, dev tools by Google (https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk?hl=en] includes accessibility tests.)
 
 * WebAIM Accessibility evaluation tool: [WAVE, Chrome plugin](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US). View the contrast tab. Shows only contrast issues. Includes color contrast checker you can use to find a combination of colors that does pass. 
 * Google dev tools Lighthouse plugin
