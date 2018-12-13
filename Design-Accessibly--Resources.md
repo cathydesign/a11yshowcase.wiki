@@ -40,11 +40,7 @@ Color Vision Simulator (CVSimulator) by Kazunori Asada shows deuteranopia, prota
 * [CVSimulator, Android](https://play.google.com/store/apps/details?id=asada0.android.cvsimulator&hl=en)
 
 
-Low Vision simulators, Braille Institute. Simulates inherited and age-related conditions.  
-
-* [iOS: VisionSim](https://itunes.apple.com/us/app/visionsim-by-braille-institute/id525114829?mt=8) 
-
-* [Android: VisionSim](https://play.google.com/store/apps/details?id=com.BrailleIns.VisionSim&hl=en" )
+ 
 
 ## Accessibility Guidelines
 
